@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro Oficial</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f0f1a, #1c1c2e);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease;
+}
+
+section.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+p {
+    max-width: 650px;
+    font-size: 1.2em;
+    line-height: 1.7;
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    font-size: 1em;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff1e4d;
+}
+</style>
+</head>
+
+<body>
+
+<section class="active">
+<h1>Arquivo Confidencial</h1>
+<p>
+Existe uma pessoa que não deveria ser comum.
+Mas é.
+E isso é o que mais impressiona.
+</p>
+<button onclick="next(1)">Continuar</button>
+</section>
+
+<section>
+<h1>Análise Detalhada</h1>
+<p>
+Sorriso que parece simples… mas muda o ambiente.<br>
+Olhar que não força atenção… mas prende.<br>
+Presença que não tenta ser notada… mas é impossível ignorar.
+</p>
+<button onclick="next(2)">Prosseguir</button>
+</section>
+
+<section>
+<h1>Efeitos Colaterais Identificados</h1>
+<p>
+Após exposição frequente, foram detectados os seguintes sintomas:<br><br>
+
+• Pensamentos aleatórios envolvendo você.<br>
+• Comparações injustas (ninguém parece interessante igual).<br>
+• Vontade inexplicável de ouvir sua voz mais uma vez.<br>
+• Sorrisos involuntários ao lembrar de detalhes mínimos.<br><br>
+
+Conclusão científica: alto nível de impacto emocional.
+</p>
+<button onclick="next(3)">Última Observação</button>
+</section>
+
+<section>
+<h1>Última Observação</h1>
+<p>
+Você não é a Medusa,<br>
+mas eu olharia nos seus olhos<br>
+só pra virar pedra<br>
+e te admirar pela eternidade.
+</p>
+</section>
+
+<script>
+function next(index) {
+    const sections = document.querySelectorAll("section");
+    sections.forEach(sec => sec.classList.remove("active"));
+    sections[index].classList.add("active");
+}
+</script>
+
+</body>
+</html>
